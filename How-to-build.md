@@ -31,4 +31,4 @@ $ make mx6ull_14x14_evk_emmc_defconfig
 $ make u-boot.imx -j 8
 ```
 
-[1]: fsl-framebuffer-glibc-x86_64-core-image-minimal-cortexa7t2hf-neon-imx6ullevk-toolchain-5.0-snapshot-20251030.sh
+> [1] fsl-framebuffer-glibc-x86_64-core-image-minimal-cortexa7t2hf-neon-imx6ullevk-toolchain-5.0-snapshot-20251030.sh
